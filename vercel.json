@@ -2,7 +2,41 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/:path*", "has": [{ "type": "host", "value": "loja.assistentesocializando.com" }], "destination": "https://store.assistentesocializando.com/:path*", "permanent": true },
-    { "source": "/:path*", "has": [{ "type": "host", "value": "socializando-store.vercel.app" }], "destination": "https://store.assistentesocializando.com/:path*", "permanent": true }
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "loja.assistentesocializando.com"
+        }
+      ],
+      "destination": "https://store.assistentesocializando.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "socializando-store.vercel.app"
+        }
+      ],
+      "destination": "https://store.assistentesocializando.com/:path*",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/planner",
+      "destination": "https://planner-social-2027.vercel.app/"
+    },
+    {
+      "source": "/_next/:path*",
+      "destination": "https://planner-social-2027.vercel.app/_next/:path*"
+    },
+    {
+      "source": "/images/:path*",
+      "destination": "https://planner-social-2027.vercel.app/images/:path*"
+    }
   ]
 }
