@@ -1,1 +1,8 @@
-{ "cleanUrls": true, "trailingSlash": false }
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/:path*", "has": [{ "type": "host", "value": "loja.assistentesocializando.com" }], "destination": "https://store.assistentesocializando.com/:path*", "permanent": true },
+    { "source": "/:path*", "has": [{ "type": "host", "value": "socializando-store.vercel.app" }], "destination": "https://store.assistentesocializando.com/:path*", "permanent": true }
+  ]
+}
